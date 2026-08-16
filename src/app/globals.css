@@ -1,8 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8fafc;
+  /* bg-slate-50 pour notre fond académique pur */
+  --foreground: #0f172a;
+  /* text-slate-900 pour le texte */
 }
 
 @theme inline {
@@ -12,12 +14,7 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+/* Fin du mode sombre imposé. L'application reste claire, sobre et professionnelle. */
 
 body {
   background: var(--background);
